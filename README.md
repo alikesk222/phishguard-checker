@@ -2,6 +2,11 @@
 
 > URL and email phishing detection toolkit — no ML required, just smart heuristics + VirusTotal.
 
+[![CI](https://github.com/alikesk222/phishguard-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/alikesk222/phishguard-checker/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/phishguard-checker.svg)](https://pypi.org/project/phishguard-checker/)
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+
 Analyze suspicious URLs and emails for phishing indicators using entropy analysis, domain intelligence, WHOIS lookups, and optional VirusTotal integration. Works offline for most checks.
 
 ---
@@ -21,7 +26,7 @@ Analyze suspicious URLs and emails for phishing indicators using entropy analysi
 ## Install
 
 ```bash
-git clone https://github.com/yourusername/phishguard-checker.git
+git clone https://github.com/alikesk222/phishguard-checker.git
 cd phishguard-checker
 pip install -e .
 ```

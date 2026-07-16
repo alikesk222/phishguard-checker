@@ -9,7 +9,7 @@ description = "URL and email phishing detection toolkit with VirusTotal integrat
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.11"
-authors = [{ name = "your-username" }]
+authors = [{ name = "alikesk222" }]
 keywords = ["security", "phishing", "url-analysis", "virustotal", "email-security", "anti-phishing"]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -29,15 +29,20 @@ dependencies = [
 
 [project.optional-dependencies]
 virustotal = []
+dev = ["pytest>=7", "pytest-asyncio>=0.21"]
 
 [project.scripts]
 phishguard = "phishguard.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/yourusername/phishguard-checker"
-Repository = "https://github.com/yourusername/phishguard-checker"
-Issues = "https://github.com/yourusername/phishguard-checker/issues"
+Homepage = "https://github.com/alikesk222/phishguard-checker"
+Repository = "https://github.com/alikesk222/phishguard-checker"
+Issues = "https://github.com/alikesk222/phishguard-checker/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["phishguard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
